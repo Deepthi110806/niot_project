@@ -1,0 +1,143 @@
+/* ===========================
+   FADE IN ANIMATION
+=========================== */
+
+@keyframes fadeUp {
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.hero-content{
+
+    animation:fadeUp 1.5s ease;
+
+}
+
+/* ===========================
+   LOGO FLOAT
+=========================== */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+.logo-box{
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+/* ===========================
+   GLOW
+=========================== */
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:
+        0 0 20px #ff4da6,
+        0 0 40px #ff4da6;
+
+    }
+
+    50%{
+
+        box-shadow:
+        0 0 40px #ff4da6,
+        0 0 80px #ff4da6;
+
+    }
+
+    100%{
+
+        box-shadow:
+        0 0 20px #ff4da6,
+        0 0 40px #ff4da6;
+
+    }
+
+}
+
+.logo-box{
+
+    animation:
+    float 4s ease-in-out infinite,
+    glow 3s infinite;
+
+}
+
+/* ===========================
+   BUTTON PULSE
+=========================== */
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+.btn{
+
+    animation:pulse 2s infinite;
+
+}
+
+/* ===========================
+   BACKGROUND FLOAT
+=========================== */
+
+.circle1{
+
+    animation:float 8s infinite;
+
+}
+
+.circle2{
+
+    animation:float 10s infinite;
+
+}
+
+.circle3{
+
+    animation:float 12s infinite;
+
+}
